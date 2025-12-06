@@ -1,0 +1,436 @@
+,Scientific.name,Main.habitat
+1,Acanthis_flammea,NA
+3,Accipiter_brevipes,NA
+4,Accipiter_gentilis,BOR & TEMP FOREST
+5,Accipiter_nisus,BOR & TEMP FOREST
+6,Acrocephalus_agricola,INLAND WETLANDS
+7,Acrocephalus_arundinaceus,INLAND WETLANDS
+8,Acrocephalus_dumetorum,NA
+9,Acrocephalus_melanopogon,INLAND WETLANDS
+10,Acrocephalus_paludicola,NA
+11,Acrocephalus_palustris,NA
+12,Acrocephalus_schoenobaenus,INLAND WETLANDS
+13,Acrocephalus_scirpaceus,INLAND WETLANDS
+14,Actitis_hypoleucos,INLAND WETLANDS
+15,Aegithalos_caudatus,NA
+16,Aegolius_funereus,BOR & TEMP FOREST
+17,Aegypius_monachus,MED HABITATS
+18,Alauda_arvensis,AGRI & GRASS
+20,Alaudala_rufescens,AGRI & GRASS
+21,Alca_torda,MARINE & COASTAL
+22,Alcedo_atthis,INLAND WETLANDS
+23,Alectoris_barbara,MED HABITATS
+24,Alectoris_chukar,MED HABITATS
+25,Alectoris_graeca,NA
+26,Alectoris_rufa,AGRI & GRASS
+30,Anas_acuta,NA
+31,Anas_crecca,INLAND WETLANDS
+32,Anas_platyrhynchos,INLAND WETLANDS
+33,Anser_albifrons,"TUNDRA, MIRE & MOOR"
+34,Anser_anser,NA
+35,Anser_brachyrhynchus,NA
+36,Anser_erythropus,"TUNDRA, MIRE & MOOR"
+37,Anser_fabalis,"TUNDRA, MIRE & MOOR"
+38,Anthropoides_virgo,AGRI & GRASS
+40,Anthus_campestris,AGRI & GRASS
+41,Anthus_cervinus,"TUNDRA, MIRE & MOOR"
+43,Anthus_petrosus,MARINE & COASTAL
+44,Anthus_pratensis,AGRI & GRASS
+45,Anthus_spinoletta,MONTANE GRASS
+46,Anthus_trivialis,BOR & TEMP FOREST
+47,Apus_affinis,MED HABITATS
+48,Apus_apus,NA
+49,Apus_caffer,MED HABITATS
+50,Apus_pallidus,MED HABITATS
+52,Aquila_adalberti,MED HABITATS
+53,Aquila_chrysaetos,NA
+54,Aquila_fasciata,MED HABITATS
+55,Aquila_heliaca,AGRI & GRASS
+57,Ardea_alba,INLAND WETLANDS
+58,Ardea_cinerea,INLAND WETLANDS
+59,Ardea_purpurea,INLAND WETLANDS
+60,Ardeola_ralloides,INLAND WETLANDS
+61,Arenaria_interpres,MARINE & COASTAL
+63,Asio_flammeus,AGRI & GRASS
+64,Asio_otus,NA
+65,Athene_noctua,AGRI & GRASS
+66,Aythya_ferina,INLAND WETLANDS
+67,Aythya_fuligula,INLAND WETLANDS
+68,Aythya_marila,"TUNDRA, MIRE & MOOR"
+69,Aythya_nyroca,INLAND WETLANDS
+70,Bombycilla_garrulus,BOR & TEMP FOREST
+71,Bonasa_bonasia,BOR & TEMP FOREST
+72,Botaurus_stellaris,INLAND WETLANDS
+73,Branta_bernicla,"TUNDRA, MIRE & MOOR"
+74,Branta_leucopsis,"TUNDRA, MIRE & MOOR"
+75,Bubo_bubo,BOR & TEMP FOREST
+76,Bubo_scandiacus,"TUNDRA, MIRE & MOOR"
+77,Bubulcus_ibis,AGRI & GRASS
+78,Bucanetes_githagineus,AGRI & GRASS
+80,Bucephala_clangula,INLAND WETLANDS
+81,Bucephala_islandica,"TUNDRA, MIRE & MOOR"
+83,Burhinus_oedicnemus,AGRI & GRASS
+84,Buteo_buteo,NA
+85,Buteo_lagopus,"TUNDRA, MIRE & MOOR"
+86,Buteo_rufinus,AGRI & GRASS
+87,Calandrella_brachydactyla,AGRI & GRASS
+88,Calcarius_lapponicus,"TUNDRA, MIRE & MOOR"
+90,Calidris_alpina,"TUNDRA, MIRE & MOOR"
+92,Calidris_falcinellus,"TUNDRA, MIRE & MOOR"
+93,Calidris_maritima,"TUNDRA, MIRE & MOOR"
+94,Calidris_minuta,"TUNDRA, MIRE & MOOR"
+95,Calidris_pugnax,NA
+96,Calidris_temminckii,"TUNDRA, MIRE & MOOR"
+98,Calonectris_borealis,MARINE & COASTAL
+99,Calonectris_diomedea,MARINE & COASTAL
+100,Caprimulgus_europaeus,NA
+101,Caprimulgus_ruficollis,MED HABITATS
+102,Carduelis_carduelis,NA
+103,Carduelis_citrinella,BOR & TEMP FOREST
+104,Carduelis_corsicana,MED HABITATS
+105,Carpodacus_erythrinus,NA
+108,Catharacta_skua,MARINE & COASTAL
+109,Cecropis_daurica,MED HABITATS
+110,Cepphus_grylle,MARINE & COASTAL
+111,Cercotrichas_galactotes,MED HABITATS
+112,Certhia_brachydactyla,BOR & TEMP FOREST
+113,Certhia_familiaris,BOR & TEMP FOREST
+115,Cettia_cetti,INLAND WETLANDS
+116,Charadrius_alexandrinus,MARINE & COASTAL
+118,Charadrius_dubius,INLAND WETLANDS
+119,Charadrius_hiaticula,MARINE & COASTAL
+121,Chersophilus_duponti,AGRI & GRASS
+123,Chlidonias_hybrida,INLAND WETLANDS
+124,Chlidonias_leucopterus,INLAND WETLANDS
+125,Chlidonias_niger,INLAND WETLANDS
+126,Chloris_chloris,NA
+127,Ciconia_ciconia,AGRI & GRASS
+128,Ciconia_nigra,NA
+129,Cinclus_cinclus,INLAND WETLANDS
+130,Circaetus_gallicus,MED HABITATS
+131,Circus_aeruginosus,INLAND WETLANDS
+132,Circus_cyaneus,NA
+133,Circus_macrourus,AGRI & GRASS
+134,Circus_pygargus,AGRI & GRASS
+135,Cisticola_juncidis,INLAND WETLANDS
+136,Clamator_glandarius,MED HABITATS
+137,Clanga_clanga,NA
+138,Clanga_pomarina,BOR & TEMP FOREST
+139,Clangula_hyemalis,"TUNDRA, MIRE & MOOR"
+140,Coccothraustes_coccothraustes,BOR & TEMP FOREST
+143,Columba_livia,NA
+144,Columba_oenas,BOR & TEMP FOREST
+145,Columba_palumbus,NA
+147,Coracias_garrulus,AGRI & GRASS
+148,Corvus_corax,NA
+149,Corvus_corone,NA
+150,Corvus_frugilegus,AGRI & GRASS
+151,Corvus_monedula,NA
+152,Coturnix_coturnix,AGRI & GRASS
+153,Crex_crex,AGRI & GRASS
+154,Cuculus_canorus,NA
+155,Cursorius_cursor,AGRI & GRASS
+156,Cyanecula_svecica,"TUNDRA, MIRE & MOOR"
+157,Cyanistes_caeruleus,NA
+158,Cyanistes_cyanus,BOR & TEMP FOREST
+159,Cyanistes_teneriffae,MED HABITATS
+160,Cyanopica_cooki,MED HABITATS
+162,Cygnus_cygnus,NA
+163,Cygnus_olor,INLAND WETLANDS
+164,Delichon_urbicum,NA
+165,Dendrocopos_leucotos,BOR & TEMP FOREST
+166,Dendrocopos_major,NA
+167,Dendrocopos_syriacus,NA
+168,Dryobates_minor,BOR & TEMP FOREST
+169,Dryocopus_martius,BOR & TEMP FOREST
+170,Egretta_garzetta,INLAND WETLANDS
+171,Elanus_caeruleus,AGRI & GRASS
+172,Emberiza_aureola,AGRI & GRASS
+175,Emberiza_caesia,MED HABITATS
+176,Emberiza_calandra,AGRI & GRASS
+177,Emberiza_cia,NA
+178,Emberiza_cineracea,MED HABITATS
+179,Emberiza_cirlus,AGRI & GRASS
+180,Emberiza_citrinella,AGRI & GRASS
+181,Emberiza_hortulana,AGRI & GRASS
+183,Emberiza_melanocephala,AGRI & GRASS
+185,Emberiza_pusilla,"TUNDRA, MIRE & MOOR"
+186,Emberiza_rustica,BOR & TEMP FOREST
+187,Emberiza_schoeniclus,INLAND WETLANDS
+188,Eremophila_alpestris,"TUNDRA, MIRE & MOOR"
+189,Erithacus_rubecula,NA
+190,Eudromias_morinellus,"TUNDRA, MIRE & MOOR"
+191,Falco_biarmicus,AGRI & GRASS
+192,Falco_cherrug,AGRI & GRASS
+193,Falco_columbarius,"TUNDRA, MIRE & MOOR"
+194,Falco_eleonorae,MARINE & COASTAL
+195,Falco_naumanni,AGRI & GRASS
+196,Falco_peregrinus,NA
+197,Falco_rusticolus,"TUNDRA, MIRE & MOOR"
+198,Falco_subbuteo,NA
+199,Falco_tinnunculus,AGRI & GRASS
+200,Falco_vespertinus,AGRI & GRASS
+201,Ficedula_albicollis,BOR & TEMP FOREST
+202,Ficedula_hypoleuca,BOR & TEMP FOREST
+203,Ficedula_parva,BOR & TEMP FOREST
+204,Ficedula_semitorquata,BOR & TEMP FOREST
+206,Fratercula_arctica,MARINE & COASTAL
+207,Fringilla_coelebs,NA
+208,Fringilla_montifringilla,NA
+211,Fulica_atra,INLAND WETLANDS
+212,Fulica_cristata,INLAND WETLANDS
+213,Fulmarus_glacialis,MARINE & COASTAL
+214,Galerida_cristata,AGRI & GRASS
+215,Galerida_theklae,AGRI & GRASS
+216,Gallinago_gallinago,NA
+217,Gallinago_media,"TUNDRA, MIRE & MOOR"
+220,Gallinula_chloropus,INLAND WETLANDS
+221,Garrulus_glandarius,BOR & TEMP FOREST
+223,Gavia_arctica,INLAND WETLANDS
+224,Gavia_immer,"TUNDRA, MIRE & MOOR"
+225,Gavia_stellata,"TUNDRA, MIRE & MOOR"
+226,Gelochelidon_nilotica,NA
+227,Geronticus_eremita,AGRI & GRASS
+228,Glareola_nordmanni,AGRI & GRASS
+229,Glareola_pratincola,NA
+230,Glaucidium_passerinum,BOR & TEMP FOREST
+231,Grus_grus,NA
+234,Gypaetus_barbatus,MONTANE GRASS
+235,Gyps_fulvus,NA
+236,Haematopus_ostralegus,MARINE & COASTAL
+238,Haliaeetus_albicilla,NA
+239,Hieraaetus_pennatus,MED HABITATS
+240,Himantopus_himantopus,INLAND WETLANDS
+241,Hippolais_icterina,NA
+243,Hippolais_olivetorum,AGRI & GRASS
+244,Hippolais_polyglotta,NA
+245,Hirundo_rustica,AGRI & GRASS
+246,Histrionicus_histrionicus,MARINE & COASTAL
+247,Hydrobates_castro,MARINE & COASTAL
+248,Hydrobates_leucorhous,MARINE & COASTAL
+250,Hydrobates_pelagicus,MARINE & COASTAL
+251,Hydrocoloeus_minutus,INLAND WETLANDS
+252,Hydroprogne_caspia,MARINE & COASTAL
+253,Iduna_caligata,NA
+254,Iduna_opaca,NA
+255,Iduna_pallida,NA
+257,Irania_gutturalis,MED HABITATS
+258,Ixobrychus_minutus,INLAND WETLANDS
+259,Jynx_torquilla,NA
+261,Lagopus_lagopus,"TUNDRA, MIRE & MOOR"
+262,Lagopus_muta,"TUNDRA, MIRE & MOOR"
+263,Lanius_collurio,AGRI & GRASS
+264,Lanius_excubitor,AGRI & GRASS
+265,Lanius_meridionalis,AGRI & GRASS
+266,Lanius_minor,AGRI & GRASS
+267,Lanius_nubicus,AGRI & GRASS
+268,Lanius_senator,AGRI & GRASS
+269,Larus_argentatus,MARINE & COASTAL
+271,Larus_audouinii,MARINE & COASTAL
+272,Larus_cachinnans,NA
+273,Larus_canus,NA
+274,Larus_fuscus,MARINE & COASTAL
+275,Larus_genei,MARINE & COASTAL
+277,Larus_hyperboreus,MARINE & COASTAL
+278,Larus_ichthyaetus,MARINE & COASTAL
+279,Larus_marinus,MARINE & COASTAL
+280,Larus_melanocephalus,MARINE & COASTAL
+281,Larus_michahellis,NA
+282,Larus_ridibundus,INLAND WETLANDS
+283,Leiopicus_medius,BOR & TEMP FOREST
+284,Limosa_lapponica,"TUNDRA, MIRE & MOOR"
+285,Limosa_limosa,AGRI & GRASS
+286,Linaria_cannabina,AGRI & GRASS
+287,Linaria_flavirostris,"TUNDRA, MIRE & MOOR"
+288,Locustella_fluviatilis,NA
+290,Locustella_luscinioides,INLAND WETLANDS
+291,Locustella_naevia,NA
+292,Lophophanes_cristatus,BOR & TEMP FOREST
+293,Loxia_curvirostra,BOR & TEMP FOREST
+294,Loxia_leucoptera,BOR & TEMP FOREST
+295,Loxia_pytyopsittacus,BOR & TEMP FOREST
+296,Loxia_scotica,BOR & TEMP FOREST
+297,Lullula_arborea,NA
+298,Luscinia_luscinia,NA
+299,Luscinia_megarhynchos,NA
+300,Lymnocryptes_minimus,"TUNDRA, MIRE & MOOR"
+302,Lyrurus_tetrix,NA
+303,Mareca_penelope,NA
+304,Mareca_strepera,NA
+305,Marmaronetta_angustirostris,NA
+306,Melanitta_fusca,"TUNDRA, MIRE & MOOR"
+307,Melanitta_nigra,"TUNDRA, MIRE & MOOR"
+309,Melanocorypha_calandra,AGRI & GRASS
+311,Mergellus_albellus,BOR & TEMP FOREST
+312,Mergus_merganser,INLAND WETLANDS
+313,Mergus_serrator,MARINE & COASTAL
+314,Merops_apiaster,NA
+316,Microcarbo_pygmaeus,INLAND WETLANDS
+317,Milvus_migrans,NA
+318,Milvus_milvus,BOR & TEMP FOREST
+319,Monticola_saxatilis,NA
+320,Monticola_solitarius,MED HABITATS
+321,Montifringilla_nivalis,MONTANE GRASS
+322,Morus_bassanus,MARINE & COASTAL
+323,Motacilla_alba,NA
+324,Motacilla_cinerea,INLAND WETLANDS
+325,Motacilla_citreola,"TUNDRA, MIRE & MOOR"
+326,Motacilla_flava,AGRI & GRASS
+327,Muscicapa_striata,NA
+328,Neophron_percnopterus,NA
+329,Netta_rufina,NA
+330,Nucifraga_caryocatactes,BOR & TEMP FOREST
+331,Numenius_arquata,NA
+332,Numenius_phaeopus,"TUNDRA, MIRE & MOOR"
+334,Nycticorax_nycticorax,INLAND WETLANDS
+338,Oenanthe_finschii,NA
+339,Oenanthe_hispanica,AGRI & GRASS
+340,Oenanthe_isabellina,AGRI & GRASS
+341,Oenanthe_leucura,MED HABITATS
+342,Oenanthe_oenanthe,NA
+343,Oenanthe_pleschanka,AGRI & GRASS
+346,Oriolus_oriolus,NA
+347,Otis_tarda,AGRI & GRASS
+350,Otus_scops,AGRI & GRASS
+351,Oxyura_leucocephala,INLAND WETLANDS
+353,Pandion_haliaetus,INLAND WETLANDS
+354,Panurus_biarmicus,INLAND WETLANDS
+355,Parus_major,NA
+356,Passer_domesticus,NA
+357,Passer_hispaniolensis,AGRI & GRASS
+358,Passer_italiae,NA
+360,Passer_montanus,AGRI & GRASS
+361,Pastor_roseus,AGRI & GRASS
+363,Pelecanus_crispus,INLAND WETLANDS
+364,Pelecanus_onocrotalus,INLAND WETLANDS
+365,Perdix_perdix,AGRI & GRASS
+366,Periparus_ater,BOR & TEMP FOREST
+367,Perisoreus_infaustus,BOR & TEMP FOREST
+368,Pernis_apivorus,BOR & TEMP FOREST
+369,Petronia_petronia,AGRI & GRASS
+370,Phalacrocorax_carbo,NA
+371,Phalaropus_fulicarius,"TUNDRA, MIRE & MOOR"
+372,Phalaropus_lobatus,"TUNDRA, MIRE & MOOR"
+373,Phasianus_colchicus,NA
+374,Phoenicopterus_roseus,MARINE & COASTAL
+376,Phoenicurus_ochruros,NA
+377,Phoenicurus_phoenicurus,BOR & TEMP FOREST
+378,Phylloscopus_bonelli,BOR & TEMP FOREST
+379,Phylloscopus_borealis,BOR & TEMP FOREST
+381,Phylloscopus_collybita,BOR & TEMP FOREST
+382,Phylloscopus_ibericus,MED HABITATS
+385,Phylloscopus_orientalis,NA
+386,Phylloscopus_sibilatrix,BOR & TEMP FOREST
+388,Phylloscopus_trochiloides,BOR & TEMP FOREST
+389,Phylloscopus_trochilus,NA
+390,Pica_pica,NA
+391,Picoides_tridactylus,BOR & TEMP FOREST
+392,Picus_canus,BOR & TEMP FOREST
+393,Picus_sharpei,MED HABITATS
+394,Picus_viridis,NA
+395,Pinicola_enucleator,BOR & TEMP FOREST
+396,Platalea_leucorodia,MARINE & COASTAL
+397,Plectrophenax_nivalis,"TUNDRA, MIRE & MOOR"
+398,Plegadis_falcinellus,INLAND WETLANDS
+399,Pluvialis_apricaria,"TUNDRA, MIRE & MOOR"
+401,Podiceps_auritus,INLAND WETLANDS
+402,Podiceps_cristatus,INLAND WETLANDS
+403,Podiceps_grisegena,INLAND WETLANDS
+404,Podiceps_nigricollis,INLAND WETLANDS
+405,Poecile_cinctus,BOR & TEMP FOREST
+407,Poecile_lugubris,MED HABITATS
+408,Poecile_montanus,BOR & TEMP FOREST
+409,Poecile_palustris,BOR & TEMP FOREST
+411,Porphyrio_porphyrio,MARINE & COASTAL
+412,Porzana_porzana,INLAND WETLANDS
+415,Prunella_collaris,MONTANE GRASS
+416,Prunella_modularis,NA
+419,Pterocles_alchata,AGRI & GRASS
+420,Pterocles_orientalis,AGRI & GRASS
+423,Ptyonoprogne_rupestris,MED HABITATS
+425,Puffinus_mauretanicus,MARINE & COASTAL
+426,Puffinus_puffinus,MARINE & COASTAL
+427,Puffinus_yelkouan,MARINE & COASTAL
+429,Pyrrhocorax_graculus,MONTANE GRASS
+430,Pyrrhocorax_pyrrhocorax,NA
+432,Pyrrhula_pyrrhula,BOR & TEMP FOREST
+433,Rallus_aquaticus,INLAND WETLANDS
+434,Recurvirostra_avosetta,MARINE & COASTAL
+435,Regulus_ignicapilla,NA
+437,Regulus_regulus,BOR & TEMP FOREST
+438,Remiz_pendulinus,INLAND WETLANDS
+441,Riparia_riparia,INLAND WETLANDS
+442,Rissa_tridactyla,MARINE & COASTAL
+444,Saxicola_rubetra,AGRI & GRASS
+445,Saxicola_torquatus,AGRI & GRASS
+446,Scolopax_rusticola,BOR & TEMP FOREST
+449,Serinus_serinus,AGRI & GRASS
+450,Sitta_europaea,BOR & TEMP FOREST
+451,Sitta_krueperi,MED HABITATS
+452,Sitta_neumayer,MED HABITATS
+455,Somateria_mollissima,MARINE & COASTAL
+457,Spatula_clypeata,INLAND WETLANDS
+458,Spatula_querquedula,NA
+459,Spilopelia_senegalensis,MED HABITATS
+460,Spinus_spinus,BOR & TEMP FOREST
+461,Stercorarius_longicaudus,MARINE & COASTAL
+462,Stercorarius_parasiticus,MARINE & COASTAL
+463,Stercorarius_pomarinus,MARINE & COASTAL
+464,Sterna_dougallii,MARINE & COASTAL
+465,Sterna_hirundo,NA
+466,Sterna_paradisaea,MARINE & COASTAL
+467,Sternula_albifrons,MARINE & COASTAL
+468,Streptopelia_decaocto,NA
+469,Streptopelia_turtur,AGRI & GRASS
+470,Strix_aluco,BOR & TEMP FOREST
+471,Strix_nebulosa,BOR & TEMP FOREST
+472,Strix_uralensis,BOR & TEMP FOREST
+473,Sturnus_unicolor,AGRI & GRASS
+474,Sturnus_vulgaris,AGRI & GRASS
+475,Surnia_ulula,BOR & TEMP FOREST
+476,Sylvia_atricapilla,NA
+477,Sylvia_balearica,MED HABITATS
+478,Sylvia_borin,NA
+479,Sylvia_cantillans,MED HABITATS
+480,Sylvia_communis,AGRI & GRASS
+481,Sylvia_conspicillata,MED HABITATS
+482,Sylvia_crassirostris,MED HABITATS
+483,Sylvia_curruca,NA
+484,Sylvia_hortensis,MED HABITATS
+485,Sylvia_melanocephala,MED HABITATS
+489,Sylvia_nisoria,NA
+490,Sylvia_ruppeli,MED HABITATS
+491,Sylvia_sarda,MED HABITATS
+492,Sylvia_subalpina,MED HABITATS
+493,Sylvia_undata,MED HABITATS
+494,Tachybaptus_ruficollis,INLAND WETLANDS
+495,Tachymarptis_melba,NA
+496,Tadorna_ferruginea,INLAND WETLANDS
+497,Tadorna_tadorna,MARINE & COASTAL
+498,Tarsiger_cyanurus,BOR & TEMP FOREST
+499,Tetrao_urogallus,BOR & TEMP FOREST
+502,Tetrax_tetrax,AGRI & GRASS
+503,Thalasseus_sandvicensis,MARINE & COASTAL
+504,Tichodroma_muraria,MONTANE GRASS
+505,Tringa_erythropus,"TUNDRA, MIRE & MOOR"
+506,Tringa_glareola,"TUNDRA, MIRE & MOOR"
+507,Tringa_nebularia,NA
+508,Tringa_ochropus,BOR & TEMP FOREST
+509,Tringa_stagnatilis,INLAND WETLANDS
+510,Tringa_totanus,NA
+511,Troglodytes_troglodytes,NA
+513,Turdus_iliacus,NA
+514,Turdus_merula,NA
+515,Turdus_philomelos,NA
+516,Turdus_pilaris,NA
+517,Turdus_torquatus,NA
+518,Turdus_viscivorus,BOR & TEMP FOREST
+520,Tyto_alba,AGRI & GRASS
+521,Upupa_epops,AGRI & GRASS
+522,Uria_aalge,MARINE & COASTAL
+523,Uria_lomvia,MARINE & COASTAL
+527,Vanellus_spinosus,MARINE & COASTAL
+528,Vanellus_vanellus,AGRI & GRASS
+530,Xenus_cinereus,"TUNDRA, MIRE & MOOR"
+531,Zapornia_parva,INLAND WETLANDS
+532,Zapornia_pusilla,INLAND WETLANDS
